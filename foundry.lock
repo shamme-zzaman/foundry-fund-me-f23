@@ -7,14 +7,14 @@
   },
   "lib/chainlink-brownie-contracts": {
     "tag": {
-      "name": "0.6.1",
-      "rev": "c6d0ca512f1b09d93bc81415d246dbee7e5c6894"
+      "name": "1.1.1",
+      "rev": "12393bd475bd60c222ff12e75c0f68effe1bbaaf"
     }
   },
   "lib/forge-std": {
     "tag": {
-      "name": "v1.15.0",
-      "rev": "0844d7e1fc5e60d77b68e469bff60265f236c398"
+      "name": "v1.8.2",
+      "rev": "978ac6fadb62f5f0b723c996f64be52eddba6801"
     }
   },
   "lib/foundry-devops": {
